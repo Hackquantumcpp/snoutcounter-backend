@@ -3486,22 +3486,22 @@ corruption,Clarity Campaign Labs,10/15/2026,10/21/2026,1016,LV,34,60,-26,https:/
 healthcare,Clarity Campaign Labs,10/15/2026,10/21/2026,1016,LV,37,58,-21,https://www.claritycampaigns.com/clarity-omnibus-2026-oct,NA,Online Opt-In Panel,FALSE,NA,NA,NA
 immigration,Clarity Campaign Labs,10/15/2026,10/21/2026,1016,LV,44,52,-8,https://www.claritycampaigns.com/clarity-omnibus-2026-oct,NA,Online Opt-In Panel,FALSE,NA,NA,NA
 national_security,Clarity Campaign Labs,10/15/2026,10/21/2026,1016,LV,46,50,-4,https://www.claritycampaigns.com/clarity-omnibus-2026-oct,NA,Online Opt-In Panel,FALSE,NA,NA,NA
-immigration,AtlasIntel,10/28/2026,11/1/2026,3566,A,41,56,-15,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
-military,AtlasIntel,10/28/2026,11/1/2026,3566,A,39,58,-19,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Defense,NA,Excellent/good vs poor/terrible
-democracy,AtlasIntel,10/28/2026,11/1/2026,3566,A,39,60,-21,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Safeguarding democracy,NA,Excellent/good vs poor/terrible
-foreign_policy,AtlasIntel,10/28/2026,11/1/2026,3566,A,38,60,-22,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
-corruption,AtlasIntel,10/28/2026,11/1/2026,3566,A,37,60,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Combatting corruption,NA,Excellent/good vs poor/terrible
-trade_tariffs,AtlasIntel,10/28/2026,11/1/2026,3566,A,36,60,-24,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Trade policy and tariffs,NA,Excellent/good vs poor/terrible
-inequality,AtlasIntel,10/28/2026,11/1/2026,3566,A,37,60,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Inequality and social policy,NA,Excellent/good vs poor/terrible
-economy,AtlasIntel,10/28/2026,11/1/2026,3566,A,37,60,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,U.S. economy and jobs,NA,Excellent/good vs poor/terrible
-govt_efficiency,AtlasIntel,10/28/2026,11/1/2026,3566,A,38,60,-22,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
-energy,AtlasIntel,10/28/2026,11/1/2026,3566,A,35,59,-24,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
-taxes,AtlasIntel,10/28/2026,11/1/2026,3566,A,36,59,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
-education,AtlasIntel,10/28/2026,11/1/2026,3566,A,34,61,-27,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
-environment,AtlasIntel,10/28/2026,11/1/2026,3566,A,34,59,-25,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Envirnomental protection,NA,Excellent/good vs poor/terrible
-agriculture,AtlasIntel,10/28/2026,11/1/2026,3566,A,35,58,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
-national_debt,AtlasIntel,10/28/2026,11/1/2026,3566,A,30,64,-34,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Deficit and national debt,NA,Excellent/good vs poor/terrible
-healthcare,AtlasIntel,10/28/2026,11/1/2026,3566,A,34,61,-27,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
+immigration,AtlasIntel,10/28/2026,11/1/2026,3566,LV,41,56,-15,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
+military,AtlasIntel,10/28/2026,11/1/2026,3566,LV,39,58,-19,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Defense,NA,Excellent/good vs poor/terrible
+democracy,AtlasIntel,10/28/2026,11/1/2026,3566,LV,39,60,-21,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Safeguarding democracy,NA,Excellent/good vs poor/terrible
+foreign_policy,AtlasIntel,10/28/2026,11/1/2026,3566,LV,38,60,-22,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
+corruption,AtlasIntel,10/28/2026,11/1/2026,3566,LV,37,60,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Combatting corruption,NA,Excellent/good vs poor/terrible
+trade_tariffs,AtlasIntel,10/28/2026,11/1/2026,3566,LV,36,60,-24,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Trade policy and tariffs,NA,Excellent/good vs poor/terrible
+inequality,AtlasIntel,10/28/2026,11/1/2026,3566,LV,37,60,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Inequality and social policy,NA,Excellent/good vs poor/terrible
+economy,AtlasIntel,10/28/2026,11/1/2026,3566,LV,37,60,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,U.S. economy and jobs,NA,Excellent/good vs poor/terrible
+govt_efficiency,AtlasIntel,10/28/2026,11/1/2026,3566,LV,38,60,-22,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
+energy,AtlasIntel,10/28/2026,11/1/2026,3566,LV,35,59,-24,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
+taxes,AtlasIntel,10/28/2026,11/1/2026,3566,LV,36,59,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
+education,AtlasIntel,10/28/2026,11/1/2026,3566,LV,34,61,-27,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
+environment,AtlasIntel,10/28/2026,11/1/2026,3566,LV,34,59,-25,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Envirnomental protection,NA,Excellent/good vs poor/terrible
+agriculture,AtlasIntel,10/28/2026,11/1/2026,3566,LV,35,58,-23,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
+national_debt,AtlasIntel,10/28/2026,11/1/2026,3566,LV,30,64,-34,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,Deficit and national debt,NA,Excellent/good vs poor/terrible
+healthcare,AtlasIntel,10/28/2026,11/1/2026,3566,LV,34,61,-27,https://www.atlasintel.org/poll/usa-national-2026-11-01,NA,Online Ad,FALSE,NA,NA,Excellent/good vs poor/terrible
 immigration,Focaldata,10/30/2026,11/1/2026,2444,A,44,46,-2,https://www.focaldata.com/blog/democrats-lead-by-7-points-in-final-focaldata-ft-midterms-poll,Financial Times,NA,FALSE,Immigration and border security,NA,NA
 inflation,Focaldata,10/30/2026,11/1/2026,2444,A,19,68,-49,https://www.focaldata.com/blog/democrats-lead-by-7-points-in-final-focaldata-ft-midterms-poll,Financial Times,NA,FALSE,Inflation and the cost of living,NA,NA
 economy,Focaldata,10/30/2026,11/1/2026,2444,A,26,59,-33,https://www.focaldata.com/blog/democrats-lead-by-7-points-in-final-focaldata-ft-midterms-poll,Financial Times,NA,FALSE,Jobs and the economy,NA,NA
@@ -3538,3 +3538,47 @@ foreign_policy,YouGov,11/09/2026,11/11/2026,1685,A,31,61,-30,https://d3nkl3psvxx
 economy,YouGov,11/09/2026,11/11/2026,1685,A,26,67,-41,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_9PIqjA0.pdf,The Economist,Online Matched Sample,FALSE,NA,NA,NA
 crime,YouGov,11/09/2026,11/11/2026,1685,A,38,52,-14,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_9PIqjA0.pdf,The Economist,Online Matched Sample,FALSE,NA,NA,NA
 govt_spending,YouGov,11/09/2026,11/11/2026,1685,A,30,62,-32,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_9PIqjA0.pdf,The Economist,Online Matched Sample,FALSE,Taxes and government spending,NA,NA
+economy,Morning Consult,11/06/2026,11/8/2026,2200,RV,35,59,-24,https://eyokley.com/read/outlook-2026-11-09/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+national_debt,Morning Consult,11/06/2026,11/8/2026,2200,RV,35,56,-21,https://eyokley.com/read/outlook-2026-11-09/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+healthcare,Morning Consult,11/06/2026,11/8/2026,2200,RV,36,57,-21,https://eyokley.com/read/outlook-2026-11-09/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+energy,Morning Consult,11/06/2026,11/8/2026,2200,RV,38,53,-15,https://eyokley.com/read/outlook-2026-11-09/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+medicaire_social_security,Morning Consult,11/06/2026,11/8/2026,2200,RV,37,54,-17,https://eyokley.com/read/outlook-2026-11-09/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+immigration,Morning Consult,11/06/2026,11/8/2026,2200,RV,47,47,0,https://eyokley.com/read/outlook-2026-11-09/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+national_security,Morning Consult,11/06/2026,11/8/2026,2200,RV,44,47,-3,https://eyokley.com/read/outlook-2026-11-09/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+economy,Morning Consult,11/13/2026,11/15/2026,2203,RV,37,58,-21,https://eyokley.com/read/outlook-2026-11-16/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+national_debt,Morning Consult,11/13/2026,11/15/2026,2203,RV,35,56,-21,https://eyokley.com/read/outlook-2026-11-16/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+healthcare,Morning Consult,11/13/2026,11/15/2026,2203,RV,37,55,-18,https://eyokley.com/read/outlook-2026-11-16/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+energy,Morning Consult,11/13/2026,11/15/2026,2203,RV,39,52,-13,https://eyokley.com/read/outlook-2026-11-16/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+medicaire_social_security,Morning Consult,11/13/2026,11/15/2026,2203,RV,37,54,-17,https://eyokley.com/read/outlook-2026-11-16/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+immigration,Morning Consult,11/13/2026,11/15/2026,2203,RV,46,49,-3,https://eyokley.com/read/outlook-2026-11-16/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+national_security,Morning Consult,11/13/2026,11/15/2026,2203,RV,44,48,-4,https://eyokley.com/read/outlook-2026-11-16/,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+economy,Ipsos,11/13/2026,11/16/2026,1521,A,25,65,-40,https://www.ipsos.com/en-us/democrats-optimistic-republicans-discouraged-after-2026-midterms,Reuters,Probability Panel,FALSE,NA,NA,NA
+immigration,Ipsos,11/13/2026,11/16/2026,1521,A,37,53,-16,https://www.ipsos.com/en-us/democrats-optimistic-republicans-discouraged-after-2026-midterms,Reuters,Probability Panel,FALSE,NA,NA,NA
+crime,Ipsos,11/13/2026,11/16/2026,1521,A,35,50,-15,https://www.ipsos.com/en-us/democrats-optimistic-republicans-discouraged-after-2026-midterms,Reuters,Probability Panel,FALSE,NA,NA,NA
+foreign_policy,Ipsos,11/13/2026,11/16/2026,1521,A,27,59,-32,https://www.ipsos.com/en-us/democrats-optimistic-republicans-discouraged-after-2026-midterms,Reuters,Probability Panel,FALSE,NA,NA,NA
+inflation,Ipsos,11/13/2026,11/16/2026,1521,A,18,73,-55,https://www.ipsos.com/en-us/democrats-optimistic-republicans-discouraged-after-2026-midterms,Reuters,Probability Panel,FALSE,Inflation/rising prices,NA,NA
+corruption,Ipsos,11/13/2026,11/16/2026,1521,A,24,61,-37,https://www.ipsos.com/en-us/democrats-optimistic-republicans-discouraged-after-2026-midterms,Reuters,Probability Panel,FALSE,NA,NA,NA
+iran,Ipsos,11/13/2026,11/16/2026,1521,A,24,62,-38,https://www.ipsos.com/en-us/democrats-optimistic-republicans-discouraged-after-2026-midterms,Reuters,Probability Panel,FALSE,NA,NA,NA
+ai,Ipsos,11/13/2026,11/16/2026,1521,A,24,54,-30,https://www.ipsos.com/en-us/democrats-optimistic-republicans-discouraged-after-2026-midterms,Reuters,Probability Panel,FALSE,NA,NA,NA
+inflation,YouGov,11/13/2026,11/16/2026,1628,A,25,70,-45,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_oFHY5oh.pdf,The Economist,Online Matched Sample,FALSE,NA,NA,NA
+immigration,YouGov,11/13/2026,11/16/2026,1628,A,39,54,-15,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_oFHY5oh.pdf,The Economist,Online Matched Sample,FALSE,NA,NA,NA
+civil_rights,YouGov,11/13/2026,11/16/2026,1628,A,33,55,-22,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_oFHY5oh.pdf,The Economist,Online Matched Sample,FALSE,NA,NA,NA
+healthcare,YouGov,11/13/2026,11/16/2026,1628,A,28,61,-33,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_oFHY5oh.pdf,The Economist,Online Matched Sample,FALSE,NA,NA,NA
+economy,Echelon Insights,11/12/2026,11/16/2026,1027,LV,31,67,-36,https://echeloninsights.com/insights/november-2026-verified-voter-omnibus,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+immigration,Echelon Insights,11/12/2026,11/16/2026,1027,LV,42,57,-15,https://echeloninsights.com/insights/november-2026-verified-voter-omnibus,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+foreign_policy,Echelon Insights,11/12/2026,11/16/2026,1027,LV,33,63,-30,https://echeloninsights.com/insights/november-2026-verified-voter-omnibus,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+iran,Echelon Insights,11/12/2026,11/16/2026,1027,LV,29,67,-38,https://echeloninsights.com/insights/november-2026-verified-voter-omnibus,NA,Online Opt-In Panel,FALSE,NA,NA,NA
+trade_tariffs,Echelon Insights,11/12/2026,11/16/2026,1027,LV,31,65,-34,https://echeloninsights.com/insights/november-2026-verified-voter-omnibus,NA,Online Opt-In Panel,FALSE,Tariffs,NA,NA
+inflation,Verasight,11/13/2026,11/16/2026,1528,A,19,76,-57,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,Prices/inflation,NA,NA
+healthcare,Verasight,11/13/2026,11/16/2026,1528,A,28,64,-36,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,NA,NA,NA
+foreign_policy,Verasight,11/13/2026,11/16/2026,1528,A,31,62,-31,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,NA,NA,NA
+trade_tariffs,Verasight,11/13/2026,11/16/2026,1528,A,32,61,-29,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,Trade with other countries,NA,NA
+economy,Verasight,11/13/2026,11/16/2026,1528,A,32,62,-30,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,Jobs and the economy,NA,NA
+ai,Verasight,11/13/2026,11/16/2026,1528,A,29,58,-29,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,NA,NA,NA
+democracy,Verasight,11/13/2026,11/16/2026,1528,A,31,60,-29,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,Elections and democracy,NA,NA
+govt_spending,Verasight,11/13/2026,11/16/2026,1528,A,32,61,-29,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,Government funding and social programs,NA,NA
+education,Verasight,11/13/2026,11/16/2026,1528,A,33,57,-24,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,NA,NA,NA
+deportations,Verasight,11/13/2026,11/16/2026,1528,A,38,57,-19,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,NA,NA,NA
+immigration,Verasight,11/13/2026,11/16/2026,1528,A,39,56,-17,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,NA,NA,NA
+crime,Verasight,11/13/2026,11/16/2026,1528,A,42,51,-9,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,Crime and public safety,NA,NA
+border_security,Verasight,11/13/2026,11/16/2026,1528,A,46,50,-4,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release,Strength In Numbers,Text/Online Ad/Email,FALSE,NA,NA,NA

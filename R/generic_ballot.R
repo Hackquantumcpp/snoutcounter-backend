@@ -185,7 +185,7 @@ poll_avg <- function(data_frame, date) {
 avg_over_time <- function(data_frame) {
   df <- data_frame # Copy data frame
   
-  date_interv <- seq(ymd("2025-01-03"), today(), by = "day")
+  date_interv <- seq(ymd("2025-01-03"), ymd("2026-11-02"), by = "day")
   
   print(interactive())
   
@@ -362,7 +362,7 @@ ggplot(
     x = "Date",
     y = "%",
     title = "Generic Ballot"
-  ) + xlim(ymd('2025-01-21'), today())
+  ) + xlim(ymd('2025-01-21'), ymd("2026-11-02"))
 
 ggplot(
   generic_ballot_avg, mapping = aes(x = end_date, y = net)
@@ -374,7 +374,7 @@ ggplot(
   x = "Date",
   y = "Rep-Dem Spread %",
   title = "Generic Ballot Spread"
-) + xlim(ymd('2025-01-21'), today())
+) + xlim(ymd('2025-01-21'), ymd("2026-11-02"))
 
 setwd("../averages/")
 
@@ -384,7 +384,7 @@ setwd("../R/")
 
 # Polls dataset - display table
 
-avg_today <- poll_avg(polls, today())
+avg_today <- poll_avg(polls, ymd("2026-11-02"))
 
 polls_display <- polls_og %>% select(pollster, sponsors, start_date,
                                      end_date, sample_size, population,
