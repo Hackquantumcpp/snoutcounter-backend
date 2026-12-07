@@ -1733,4 +1733,5 @@ ActiVote,NA,2026-11-01,2026-11-30,816,A,A,35.9,59.1,NA,https://www.activote.net/
 Harris Insights & Analytics,Harvard CAPS,2026-11-20,2026-11-23,2150,RV,RV,41,56,4,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,Online Opt-In Panel,FALSE,NA,NA
 Prolific,NA,2026-11-30,2026-12-01,1509,A,A,33,65,NA,https://www.prolific.com/polling/tracker-president-trump-approval,Online Opt-In Panel,FALSE,NA,NA
 Prolific,NA,2026-11-30,2026-12-01,1114,RV,RV,34,64,NA,https://www.prolific.com/polling/tracker-president-trump-approval,Online Opt-In Panel,FALSE,NA,NA
-Data For Progress,Jacobin | DSA Fund,2026-11-05,2026-11-10,1218,LV,LV,37,61,1,https://jacobin.com/2026/12/poll-voters-midterms-democratic-socialists,Online Opt-In Panel,FALSE,NA,NA
+Data For Progress,Jacobin | DSA Fund,2026-11-05,2026-11-10,1218,LV,LV,37,61,1,https://jacobin.com/2026/12/poll-voters-midterms-democratic-socialists,Online Opt-In Panel,FALSE,DEM,NA
+Lord Ashcroft Polls,NA,2026-10-09,2026-11-01,10153,A,A,33,65,2,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,Online Opt-In Panel,FALSE,NA,NA
