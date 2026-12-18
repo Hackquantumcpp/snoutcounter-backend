@@ -1746,10 +1746,18 @@ Emerson College,NA,2026-12-06,2026-12-07,1000,RV,RV,34.8,56.6,8.6,https://emerso
 Ipsos,The Washington Post,2026-12-04,2026-12-08,2473,A,A,33,66,NA,https://www.washingtonpost.com/politics/2026/12/11/americans-want-compromise-2027-especially-trump-poll-finds/,Probability Panel,FALSE,NA,NA
 Ipsos,The Washington Post,2026-12-04,2026-12-08,NA,RV,RV,35,64,NA,https://www.washingtonpost.com/politics/2026/12/11/americans-want-compromise-2027-especially-trump-poll-finds/,Probability Panel,FALSE,NA,NA
 Hart Research Associates/Public Opinion Strategies,CNBC,2026-12-04,2026-12-08,1000,RV,RV,39,60,1,https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html,NA,FALSE,NA,NA
-RMG Research,Napolitan News Service,2026-11-30,2026-12-07,2000,RV,RV,42,55,NA,https://napolitannews.org/jobapproval,Online Opt-In Panel,FALSE,NA,NA
+RMG Research,Napolitan News Service,2026-11-30,2026-12-07,2000,RV,RV,42,55,NA,https://napolitannews.org/jobapproval,Online Opt-In Panel,TRUE,NA,NA
 SurveyMonkey,NBC News,2026-11-16,2026-12-07,20080,A,A,36,64,NA,https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281,Online Opt-In Panel,FALSE,NA,NA
 AP-NORC,NA,2026-11-20,2026-11-23,1106,A,A,30,69,NA,https://apnorc.org/projects/2027-the-publics-priorities-and-expectations/,Probability Panel,FALSE,NA,NA
 Yale University Institution for Social and Policy Studies,NA,2026-11-10,2026-11-24,3413,RV,RV,33,64,NA,https://youthpoll.yale.edu/fall-2026-results,Online Opt-In Panel,FALSE,NA,NA
 Morning Consult,NA,2026-12-11,2026-12-13,2202,RV,RV,41,57,NA,https://eyokley.com/read/outlook-2026-12-14/?return=%2Fread%2F%23archive,Online Opt-In Panel,FALSE,NA,NA
 Ipsos,Reuters,2026-12-10,2026-12-13,1514,A,A,32,65,NA,https://www.ipsos.com/en-us/heading-2027-two-three-americans-say-us-wrong-track,Probability Panel,FALSE,NA,NA
 Ipsos,Reuters,2026-12-10,2026-12-13,1139,RV,RV,35,64,NA,https://www.ipsos.com/en-us/heading-2027-two-three-americans-say-us-wrong-track,Probability Panel,FALSE,NA,NA
+YouGov,The Economist,2026-12-11,2026-12-14,1606,A,A,34,62,4,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_444YoRm.pdf,Online Matched Sample,FALSE,NA,NA
+YouGov,The Economist,2026-12-11,2026-12-14,1359,RV,RV,39,60,1,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_444YoRm.pdf,Online Matched Sample,FALSE,NA,NA
+Echelon Insights,NA,2026-12-10,2026-12-14,1010,LV,LV,37,61,1,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,Online Opt-In Panel,FALSE,NA,NA
+Marquette University Law School,NA,2026-12-02,2026-12-09,1006,A,A,32,68,NA,https://law.marquette.edu/poll/2026/12/15/mlspsc36-details/,Probability Panel,FALSE,NA,NA
+Marquette University Law School,NA,2026-12-02,2026-12-09,831,RV,RV,34,66,NA,https://law.marquette.edu/poll/2026/12/15/mlspsc36-details/,Probability Panel,FALSE,NA,NA
+Clarity Campaign Labs,NA,2026-12-04,2026-12-11,1200,RV,RV,43,54,3,https://www.claritycampaigns.com/clarity-omnibus-2026-dec,Online Opt-In Panel,FALSE,NA,NA
+Quinnipiac University,NA,2026-12-10,2026-12-14,1054,RV,RV,37,57,NA,https://poll.qu.edu/poll-release?releaseid=3973,Live Phone,FALSE,NA,NA
+Beacon Research/Shaw & Co. Research,FOX News,2026-12-11,2026-12-14,1001,RV,RV,38,62,NA,https://www.foxnews.com/politics/fox-news-poll-voters-want-leaders-compromise-expect-gridlock,Live Phone/Text-to-Web,FALSE,NA,NA
